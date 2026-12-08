@@ -133,7 +133,6 @@
 
 <div align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=PedroViniciusMD&hide_rank=true&show_icons=true&include_all_commits=true&count_private=true&bg_color=0F172A&title_color=22D3EE&icon_color=7C3AED&text_color=E2E8F0&hide_border=true&cache_seconds=86400" height="170" alt="stats" />
-  <img src="https://media.tenor.com/Nv550-6u0IsAAAAC/hxh-thumbs.gif" height="170" alt="Hunter x Hunter GIF" />
   <img src="https://github-stats-extended.vercel.app/api/top-langs?
 </div>
 
