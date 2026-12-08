@@ -129,14 +129,22 @@
 
 ---
 
-### 📈 GitHub Stats
+### 📈 GitHub Stats & Contato
 
 <div align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=PedroViniciusMD&hide_rank=true&show_icons=true&include_all_commits=true&count_private=true&bg_color=0F172A&title_color=22D3EE&icon_color=7C3AED&text_color=E2E8F0&hide_border=true&cache_seconds=86400" height="170" alt="stats" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=PedroViniciusMD&layout=compact&langs_count=10&bg_color=0F172A&title_color=22D3EE&text_color=E2E8F0&hide_border=true&cache_seconds=86400" height="170" alt="top langs" />
+  <br><br>
+  <a href="mailto:pedro.delgado@upe.br" target="_blank">
+    <img src="https://img.shields.io/badge/Email_UPE-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/PedroViniciusMD" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://linkedin.com/in/SEU-USUARIO" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
 </div>
-
----
 
 ### 🤝 Conecte-se comigo
 
